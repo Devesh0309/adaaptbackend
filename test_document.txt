@@ -1,0 +1,22 @@
+Sample Knowledge Base Document
+
+This is a test document for the Adaapt AI Knowledge Base system. 
+
+About Vector Databases:
+Vector databases are specialized storage systems designed to handle high-dimensional vector data efficiently. They enable semantic search by storing document embeddings and performing similarity searches.
+
+How Document Processing Works:
+1. Text Extraction: Documents are processed to extract plain text content
+2. Chunking: Large documents are split into smaller manageable chunks
+3. Embedding Generation: Each chunk is converted into vector embeddings using machine learning models
+4. Storage: Vectors are stored in ChromaDB with metadata for retrieval
+5. Search: User queries are embedded and compared against stored vectors for similarity
+
+Key Features:
+- Multi-format support (PDF, DOCX, CSV, JSON, HTML, Markdown)
+- Semantic search capabilities
+- Context-aware AI responses
+- Document metadata preservation
+- Real-time indexing and search
+
+This document demonstrates the file ingestion workflow and provides content for testing RAG queries.
